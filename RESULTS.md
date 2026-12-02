@@ -6,7 +6,7 @@
 - Просмотр `sample`/`head`/`tail`, проверка пропусков (`isnull`) и полных дубликатов (`duplicated`).
 - Поиск строк с одинаковым признаковым описанием (без `selling_price`)
 - Удаление с `keep='first'`, сброс индексов (`reset_index(drop=True)`).
-- `mileage`, `engine`, `max_power` — извлечение числа регуляркой (`apply` + `lambda` + `re.search`), приведение к `float`.
+- `mileage`, `engine`, `max_power` — извлечение числа регуляркой, приведение к `float`.
 - `torque` удалён (сложный формат, по условию — для простоты).
 - `engine`, `seats` → `int`.
 - Заполнение медианами, с рассчетом только по train, применёнными к train и test
